@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Neon Bike Racing</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="score-board">SCORE: <span id="score">0</span></div>
+        <canvas id="gameCanvas" width="400" height="600"></canvas>
+        <div id="start-screen" class="screen active">
+            <h1>Neon Rider</h1>
+            <p>Use Left/Right arrows or<br>tap screen sides to steer</p>
+            <button id="start-btn">Start Race</button>
+        </div>
+        <div id="game-over-screen" class="screen">
+            <h1>Crashed!</h1>
+            <p>Your Score: <span id="final-score">0</span></p>
+            <button id="restart-btn">Race Again</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
